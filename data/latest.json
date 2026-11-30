@@ -1,14 +1,14 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-11-28T01:30:30.579185+08:00",
-    "tradingDate": "2026-11-28",
+    "generatedAt": "2026-11-30T18:02:54.487417+08:00",
+    "tradingDate": "2026-11-30",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1036%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -20,185 +20,178 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 17.72
+    "errors": [
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response"
+    ],
+    "runtimeSeconds": 48.28
   },
   "market": {
-    "recommendationCount": 1,
-    "qualifiedBoardCount": 6
+    "recommendationCount": 0,
+    "qualifiedBoardCount": 0
   },
   "boards": [
     {
       "code": "BK1326",
       "name": "半导体设备",
       "kind": "Industry board",
-      "price": 36281.19,
-      "pct": 17.6,
-      "amount": 44511473222.0,
-      "turnover": 3.91,
-      "open": 31227.0,
-      "preClose": 30850.33,
-      "mainNet": 3554079488.0,
-      "rank": 1,
-      "passed": 5,
-      "qualified": true,
-      "score": 99.65,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Board turnover amount is active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 20,
-      "bigUpCount": 25
-    },
-    {
-      "code": "BK1325",
-      "name": "半导体材料",
-      "kind": "Industry board",
-      "price": 9472.48,
-      "pct": 16.57,
-      "amount": 27666007869.0,
-      "turnover": 4.97,
-      "open": 8188.13,
-      "preClose": 8126.35,
-      "mainNet": 2563325552.0,
+      "price": 40061.31,
+      "pct": 10.42,
+      "amount": 68427052489.0,
+      "turnover": 5.02,
+      "open": 37561.52,
+      "preClose": 36281.19,
+      "mainNet": 3209578496.0,
       "rank": 2,
-      "passed": 5,
-      "qualified": true,
-      "score": 99.3,
+      "passed": 3,
+      "qualified": false,
+      "score": 66.5,
       "criteria": [
         "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
         "Board turnover amount is active",
-        "Leader stocks are visible",
         "Board momentum is positive"
       ],
-      "limitUpCount": 19,
-      "bigUpCount": 32
-    },
-    {
-      "code": "BK1329",
-      "name": "集成电路制造",
-      "kind": "Industry board",
-      "price": 3198.63,
-      "pct": 16.49,
-      "amount": 32807620800.0,
-      "turnover": 4.1,
-      "open": 2764.94,
-      "preClose": 2745.95,
-      "mainNet": 2428246528.0,
-      "rank": 3,
-      "passed": 5,
-      "qualified": true,
-      "score": 98.95,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Board turnover amount is active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 3,
-      "bigUpCount": 8
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1152",
       "name": "高带宽内存",
       "kind": "Concept board",
-      "price": 1820.17,
-      "pct": 15.44,
-      "amount": 47408440770.0,
-      "turnover": 4.36,
-      "open": 1590.66,
-      "preClose": 1576.69,
-      "mainNet": 4347131648.0,
-      "rank": 4,
-      "passed": 5,
-      "qualified": true,
-      "score": 98.6,
+      "price": 2006.69,
+      "pct": 10.25,
+      "amount": 72452366943.0,
+      "turnover": 5.91,
+      "open": 1883.1,
+      "preClose": 1820.17,
+      "mainNet": 4080278528.0,
+      "rank": 3,
+      "passed": 3,
+      "qualified": false,
+      "score": 66.15,
       "criteria": [
         "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
         "Board turnover amount is active",
-        "Leader stocks are visible",
         "Board momentum is positive"
       ],
-      "limitUpCount": 17,
-      "bigUpCount": 28
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
-      "code": "BK1013",
-      "name": "华为欧拉",
-      "kind": "Concept board",
-      "price": 985.94,
-      "pct": 15.43,
-      "amount": 10767057377.0,
-      "turnover": 5.81,
-      "open": 863.23,
-      "preClose": 854.16,
-      "mainNet": 2023968720.0,
-      "rank": 5,
-      "passed": 5,
-      "qualified": true,
-      "score": 98.25,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Board turnover amount is active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 8,
-      "bigUpCount": 20
-    },
-    {
-      "code": "BK1036",
-      "name": "半导体",
+      "code": "BK1408",
+      "name": "机器人",
       "kind": "Industry board",
-      "price": 2086.73,
-      "pct": 15.0,
-      "amount": 278657630942.0,
-      "turnover": 4.95,
-      "open": 1829.59,
-      "preClose": 1814.52,
-      "mainNet": 23824181504.0,
-      "rank": 6,
-      "passed": 5,
-      "qualified": true,
-      "score": 97.9,
+      "price": 9016.07,
+      "pct": 9.89,
+      "amount": 20716335413.0,
+      "turnover": 5.76,
+      "open": 8199.25,
+      "preClose": 8204.37,
+      "mainNet": 1012356256.0,
+      "rank": 4,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.8,
       "criteria": [
         "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
         "Board turnover amount is active",
-        "Leader stocks are visible",
         "Board momentum is positive"
       ],
-      "limitUpCount": 46,
-      "bigUpCount": 50
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
-      "code": "BK0884",
-      "name": "光刻机",
+      "code": "BK1145",
+      "name": "机器人执行器",
       "kind": "Concept board",
-      "price": 3653.91,
-      "pct": 14.76,
-      "amount": 42017777813.0,
-      "turnover": 5.25,
-      "open": 3203.96,
-      "preClose": 3183.84,
-      "mainNet": 3588157184.0,
+      "price": 2003.28,
+      "pct": 9.23,
+      "amount": 36114438230.0,
+      "turnover": 5.3,
+      "open": 1845.52,
+      "preClose": 1834.06,
+      "mainNet": 2613463760.0,
+      "rank": 6,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.1,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board turnover amount is active",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1295",
+      "name": "其他数字媒体",
+      "kind": "Industry board",
+      "price": 1967.25,
+      "pct": 13.31,
+      "amount": 5919982966.0,
+      "turnover": 26.68,
+      "open": 1646.74,
+      "preClose": 1736.1,
+      "mainNet": 417233120.0,
+      "rank": 1,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.45,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1395",
+      "name": "机床工具",
+      "kind": "Industry board",
+      "price": 1724.14,
+      "pct": 9.89,
+      "amount": 7819535764.0,
+      "turnover": 10.73,
+      "open": 1587.66,
+      "preClose": 1569.0,
+      "mainNet": 234010992.0,
+      "rank": 5,
+      "passed": 2,
+      "qualified": false,
+      "score": 49.05,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1630",
+      "name": "昨日首板",
+      "kind": "Concept board",
+      "price": 13735.75,
+      "pct": 8.81,
+      "amount": 573325058110.0,
+      "turnover": 6.36,
+      "open": 13085.98,
+      "preClose": 12623.71,
+      "mainNet": 19958013952.0,
       "rank": 7,
       "passed": 2,
       "qualified": false,
@@ -210,16 +203,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1332",
-      "name": "电子化学品Ⅲ",
-      "kind": "Industry board",
-      "price": 2469.13,
-      "pct": 14.74,
-      "amount": 27709058357.0,
-      "turnover": 6.71,
-      "open": 2161.0,
-      "preClose": 2151.93,
-      "mainNet": 1141647136.0,
+      "code": "BK0884",
+      "name": "光刻机",
+      "kind": "Concept board",
+      "price": 3974.89,
+      "pct": 8.78,
+      "amount": 62311566263.0,
+      "turnover": 6.11,
+      "open": 3733.26,
+      "preClose": 3653.91,
+      "mainNet": 2884482304.0,
       "rank": 8,
       "passed": 2,
       "qualified": false,
@@ -231,16 +224,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1039",
-      "name": "电子化学品Ⅱ",
+      "code": "BK1328",
+      "name": "集成电路封测",
       "kind": "Industry board",
-      "price": 2469.13,
-      "pct": 14.74,
-      "amount": 27709058357.0,
-      "turnover": 6.71,
-      "open": 2161.0,
-      "preClose": 2151.93,
-      "mainNet": 1141647136.0,
+      "price": 7559.87,
+      "pct": 8.68,
+      "amount": 30123333419.0,
+      "turnover": 9.08,
+      "open": 7077.6,
+      "preClose": 6955.84,
+      "mainNet": 710076928.0,
       "rank": 9,
       "passed": 2,
       "qualified": false,
@@ -252,16 +245,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1328",
-      "name": "集成电路封测",
-      "kind": "Industry board",
-      "price": 6955.84,
-      "pct": 14.55,
-      "amount": 20174218362.0,
-      "turnover": 7.09,
-      "open": 6141.69,
-      "preClose": 6072.21,
-      "mainNet": 3267828512.0,
+      "code": "BK1050",
+      "name": "昨日涨停_含一字",
+      "kind": "Concept board",
+      "price": 364.18,
+      "pct": 8.66,
+      "amount": 607313297788.0,
+      "turnover": 7.21,
+      "open": 347.57,
+      "preClose": 335.16,
+      "mainNet": 20144308224.0,
       "rank": 10,
       "passed": 2,
       "qualified": false,
@@ -273,16 +266,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1688",
-      "name": "大基金持股",
+      "code": "BK0815",
+      "name": "昨日涨停",
       "kind": "Concept board",
-      "price": 950.29,
-      "pct": 14.44,
-      "amount": 80599191516.0,
-      "turnover": 4.73,
-      "open": 836.06,
-      "preClose": 830.35,
-      "mainNet": 8103091968.0,
+      "price": 395.07,
+      "pct": 8.64,
+      "amount": 606728647842.0,
+      "turnover": 7.3,
+      "open": 376.79,
+      "preClose": 363.65,
+      "mainNet": 19950788608.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -294,16 +287,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1331",
-      "name": "数字芯片设计",
+      "code": "BK1325",
+      "name": "半导体材料",
       "kind": "Industry board",
-      "price": 19364.97,
-      "pct": 14.32,
-      "amount": 122001587018.0,
-      "turnover": 5.5,
-      "open": 17057.19,
-      "preClose": 16938.84,
-      "mainNet": 10349257216.0,
+      "price": 10285.85,
+      "pct": 8.59,
+      "amount": 42024954509.0,
+      "turnover": 6.81,
+      "open": 9697.16,
+      "preClose": 9472.48,
+      "mainNet": 1394106368.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -315,131 +308,42 @@
       "bigUpCount": 0
     }
   ],
-  "recommendations": [
-    {
-      "rank": 1,
-      "code": "002559",
-      "name": "亚威股份",
-      "market": "SZ",
-      "price": 7.39,
-      "pct": 7.1,
-      "amount": 160109521.0,
-      "turnover": 4.35,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK1152",
-        "name": "高带宽内存",
-        "passed": 5,
-        "score": 98.6
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Board turnover amount is active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "First pullback plan",
-        "timeWindow": "09:40-10:10",
-        "trigger": "Wait for the first lower-volume pullback after the initial push.",
-        "priceRange": [
-          7.22,
-          7.32
-        ],
-        "quality": 12,
-        "priority": 2
-      },
-      "sellPlan": {
-        "targetPrice": 7.48,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 7.48,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 6.86,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz002559.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/002559/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    }
-  ],
+  "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "如何理解国常会对资本市场的最新定调？专家解读来了",
-      "url": "https://finance.eastmoney.com/a/202611273941634358.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "创业板指涨11.61% 科创50指数涨15.07% 超400只股涨停",
-      "url": "https://finance.eastmoney.com/a/202611273941649592.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共235只个股涨停 天圣制药5连板一图速览今日连板股&gt;&gt;  46分钟前",
+      "url": "https://www.yicai.com/news/103460244.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "新华社：国常会关于资本市场部署释放五大鲜明信号",
-      "url": "https://finance.eastmoney.com/a/202611273941653520.html",
+      "source": "Yicai",
+      "title": "不只是消费市场，外资品牌需要重算中国账跨国企业面对的不只是消费增速的变化，还有本土竞争者的成长，以及中国在设计、研发和供应链方面不断积累的能力。  1小时前",
+      "url": "https://www.yicai.com/news/103459998.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "监管部门将全力维护资本市场平稳运行",
-      "url": "https://finance.eastmoney.com/a/202611273941582334.html",
+      "source": "Yicai",
+      "title": "收盘｜上证指数涨1.89% 半导体设备板块走强沪深两市成交额2.35万亿，较上一个交易日放量3298亿。  2小时前",
+      "url": "https://www.yicai.com/news/103459964.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "国常会一个月内两提资本市场史上首次 稳市内容涉及较多",
-      "url": "https://finance.eastmoney.com/a/202611273941587192.html",
+      "source": "Yicai",
+      "title": "A股半天成交近1.5万亿元，市场期待跨年行情｜市场观察“国家队”托底稳定市场预期。  3小时前",
+      "url": "https://www.yicai.com/news/103459775.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "李强主持召开国务院常务会议 研究持续深化资本市场投融资综合改革工作",
-      "url": "https://finance.eastmoney.com/a/202611273941563415.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "中国银河证券杨超：稳市机制建设与制度改革协同推进",
-      "url": "https://finance.eastmoney.com/a/202611273942076197.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "广发证券郭磊：国常会新部署有助于市场形成“预期锚”“价值锚”“生态锚”“韧性锚”",
-      "url": "https://finance.eastmoney.com/a/202611273942068482.html",
+      "source": "Yicai",
+      "title": "比司机便宜一半，无人物流车还是不赚钱市场快速扩容的背景下，市场竞争也异常激烈。  4小时前",
+      "url": "https://www.yicai.com/news/103459749.html",
       "time": ""
     }
   ]
