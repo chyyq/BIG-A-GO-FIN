@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-11-30T18:52:27.519180+08:00",
-    "tradingDate": "2026-11-30",
+    "generatedAt": "2026-12-01T04:19:43.420026+08:00",
+    "tradingDate": "2026-12-01",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 16.02
+    "runtimeSeconds": 20.85
   },
   "market": {
     "recommendationCount": 5,
@@ -710,38 +710,38 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "暴增330%！今年全球存储芯片市场料逼近1万亿美元 融资客上周逆势押注这6股(名单)",
-      "url": "https://finance.eastmoney.com/a/202611303942656758.html",
+      "title": "以三重之稳托举中长期资金入市",
+      "url": "https://finance.eastmoney.com/a/202612013943334428.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "特斯拉出手收购机床制造商！工业母机概念活跃 多股获资金抢筹(名单)",
-      "url": "https://finance.eastmoney.com/a/202611303942680923.html",
+      "title": "海外资金持续进场 港股蓄力修复行情",
+      "url": "https://finance.eastmoney.com/a/202612013943330539.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "国常委最新定调“引爆”市场，11月主要指数收涨，A股后市怎么走？",
-      "url": "https://finance.eastmoney.com/a/202611303942977293.html",
+      "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
+      "url": "https://finance.eastmoney.com/a/202611303943215634.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "黄仁勋本周国会作证，股债市场密切关注AI交易前景并定价风险",
-      "url": "https://finance.eastmoney.com/a/202611303942895043.html",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "11月收官日A股放量上攻 后市如何走？券商喊出“跨年行情”",
-      "url": "https://finance.eastmoney.com/a/202611303942873385.html",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "上涨开启！股市“吹哨人”突然发声！A股维稳信号史无前例 指数已见底",
-      "url": "https://finance.eastmoney.com/a/202611303942969292.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     }
   ]
