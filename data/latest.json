@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-02T01:36:23.229469+08:00",
+    "generatedAt": "2026-12-02T02:06:59.134253+08:00",
     "tradingDate": "2026-12-02",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 23.76
+    "runtimeSeconds": 64.27
   },
   "market": {
     "recommendationCount": 5,
@@ -691,6 +691,36 @@
     }
   ],
   "news": [
+    {
+      "source": "Eastmoney News",
+      "title": "A股三大指数缩量收跌 稀土永磁概念股逆市掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612013943994093.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "高盛大幅上调供需缺口预测！稀土永磁板块异动拉升 中国稀土涨停",
+      "url": "https://finance.eastmoney.com/a/202612013943971545.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "中国银河证券二〇二七年度策略会： 宏观政策将保持连续性稳定性 价值风格或有更大机会",
+      "url": "https://finance.eastmoney.com/a/202612023944600471.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
     {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
