@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-03T07:23:06.040610+08:00",
+    "generatedAt": "2026-12-03T07:38:59.905681+08:00",
     "tradingDate": "2026-12-03",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 18.75
+    "runtimeSeconds": 16.06
   },
   "market": {
     "recommendationCount": 5,
@@ -697,42 +697,6 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "中一签最多赚3万元 A股再现“肉签”",
-      "url": "https://finance.eastmoney.com/a/202612023945163122.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "粤开证券首席经济学家罗志恒：政策可重点激发三大主体的积极性",
-      "url": "https://finance.eastmoney.com/a/202612033945866110.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球市场：美股三大指数涨跌不一 道指日线七连涨 国际原油、金银价格走强",
-      "url": "https://finance.eastmoney.com/a/202612033945833030.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
-      "url": "https://finance.eastmoney.com/a/202612033945822611.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -742,6 +706,18 @@
       "source": "Yicai",
       "title": "百元电商爆品叩开欧洲市场，国产动态血糖仪出海贵两倍多全球糖尿病负担撑起CGM大单品的行业叙事，也吸引了一众国内厂商乃至科技巨头相继涌入赛道。  昨天 21:49",
       "url": "https://www.yicai.com/news/103465145.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "A股多路资金悄然进场，机构跨年布局策略分化告别开门红执念，公募回归中长期产品规划。  昨天 21:13",
+      "url": "https://www.yicai.com/news/103465053.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "新能源冲击有限？车龄拉长与需求支持汽车后市场韧性增长全球汽车保有量已突破16亿辆，后市场整体规模超2.3万亿美元。  昨天 20:20",
+      "url": "https://www.yicai.com/news/103464905.html",
       "time": ""
     }
   ]
