@@ -1,14 +1,14 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-02T02:24:02.081902+08:00",
+    "generatedAt": "2026-12-02T12:38:14.951767+08:00",
     "tradingDate": "2026-12-02",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1620%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -30,170 +30,170 @@
         "note": "Optional news source OK"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 20.76
+    "errors": [
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response"
+    ],
+    "runtimeSeconds": 48.36
   },
   "market": {
-    "recommendationCount": 5,
-    "qualifiedBoardCount": 5
+    "recommendationCount": 0,
+    "qualifiedBoardCount": 0
   },
   "boards": [
     {
-      "code": "BK1626",
-      "name": "稀土",
+      "code": "BK1448",
+      "name": "横向通用软件",
       "kind": "Industry board",
-      "price": 7646.58,
-      "pct": 10.0,
-      "amount": 8864696842.0,
-      "turnover": 4.27,
-      "open": 6858.78,
-      "preClose": 6951.45,
-      "mainNet": 1183337472.0,
+      "price": 5970.89,
+      "pct": 6.53,
+      "amount": 13115441374.0,
+      "turnover": 3.79,
+      "open": 5629.61,
+      "preClose": 5605.13,
+      "mainNet": 1130594960.0,
       "rank": 1,
-      "passed": 5,
-      "qualified": true,
-      "score": 99.65,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Board turnover amount is active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 4,
-      "bigUpCount": 4
-    },
-    {
-      "code": "BK0578",
-      "name": "稀土永磁",
-      "kind": "Concept board",
-      "price": 2990.61,
-      "pct": 6.6,
-      "amount": 37861909065.0,
-      "turnover": 3.46,
-      "open": 2775.29,
-      "preClose": 2805.53,
-      "mainNet": 2123310560.0,
-      "rank": 4,
-      "passed": 5,
-      "qualified": true,
-      "score": 98.6,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Board turnover amount is active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 11,
-      "bigUpCount": 24
-    },
-    {
-      "code": "BK1618",
-      "name": "磁性材料",
-      "kind": "Industry board",
-      "price": 4872.15,
-      "pct": 8.78,
-      "amount": 7687874536.0,
-      "turnover": 5.95,
-      "open": 4419.56,
-      "preClose": 4478.77,
-      "mainNet": 518283232.0,
-      "rank": 2,
-      "passed": 4,
-      "qualified": true,
-      "score": 82.9,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 3,
-      "bigUpCount": 11
-    },
-    {
-      "code": "BK1556",
-      "name": "教育运营及其他",
-      "kind": "Industry board",
-      "price": 1084.89,
-      "pct": 7.77,
-      "amount": 634454639.0,
-      "turnover": 9.09,
-      "open": 1021.81,
-      "preClose": 1006.67,
-      "mainNet": -4550281.0,
-      "rank": 3,
-      "passed": 4,
-      "qualified": true,
-      "score": 82.55,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 1,
-      "bigUpCount": 1
-    },
-    {
-      "code": "BK1625",
-      "name": "钨",
-      "kind": "Industry board",
-      "price": 5781.34,
-      "pct": 6.17,
-      "amount": 10360765300.0,
-      "turnover": 7.27,
-      "open": 5372.11,
-      "preClose": 5445.44,
-      "mainNet": 375897536.0,
-      "rank": 5,
-      "passed": 4,
-      "qualified": true,
-      "score": 81.85,
+      "passed": 3,
+      "qualified": false,
+      "score": 66.85,
       "criteria": [
         "Board rank is strong or improving",
         "Board turnover amount is active",
-        "Leader stocks are visible",
         "Board momentum is positive"
       ],
       "limitUpCount": 0,
-      "bigUpCount": 2
+      "bigUpCount": 0
     },
     {
-      "code": "BK1620",
-      "name": "钴",
+      "code": "BK1444",
+      "name": "IT服务Ⅲ",
       "kind": "Industry board",
-      "price": 847.89,
-      "pct": 6.08,
-      "amount": 1527777621.0,
-      "turnover": 9.18,
-      "open": 799.93,
-      "preClose": 799.3,
-      "mainNet": 42471278.0,
+      "price": 7483.05,
+      "pct": 5.28,
+      "amount": 47703148293.0,
+      "turnover": 3.6,
+      "open": 7174.19,
+      "preClose": 7107.93,
+      "mainNet": 1725558528.0,
+      "rank": 3,
+      "passed": 3,
+      "qualified": false,
+      "score": 66.15,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board turnover amount is active",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1238",
+      "name": "IT服务Ⅱ",
+      "kind": "Industry board",
+      "price": 7483.05,
+      "pct": 5.28,
+      "amount": 47703148293.0,
+      "turnover": 3.6,
+      "open": 7174.19,
+      "preClose": 7107.93,
+      "mainNet": 1725558528.0,
+      "rank": 4,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.8,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board turnover amount is active",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1207",
+      "name": "计算机",
+      "kind": "Industry board",
+      "price": 7303.55,
+      "pct": 4.56,
+      "amount": 110568221814.0,
+      "turnover": 3.29,
+      "open": 7033.86,
+      "preClose": 6985.0,
+      "mainNet": 2699658752.0,
+      "rank": 5,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.45,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board turnover amount is active",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK0737",
+      "name": "软件开发",
+      "kind": "Industry board",
+      "price": 990.45,
+      "pct": 4.54,
+      "amount": 43454509139.0,
+      "turnover": 3.39,
+      "open": 951.9,
+      "preClose": 947.42,
+      "mainNet": 1435136256.0,
       "rank": 6,
       "passed": 3,
       "qualified": false,
       "score": 65.1,
       "criteria": [
         "Board rank is strong or improving",
-        "Leader stocks are visible",
+        "Board turnover amount is active",
         "Board momentum is positive"
       ],
       "limitUpCount": 0,
-      "bigUpCount": 2
+      "bigUpCount": 0
     },
     {
-      "code": "BK1469",
-      "name": "涂料",
+      "code": "BK1589",
+      "name": "通信应用增值服务",
       "kind": "Industry board",
-      "price": 739.62,
-      "pct": 5.15,
-      "amount": 113969593.0,
-      "turnover": 0.71,
-      "open": 709.79,
-      "preClose": 703.42,
-      "mainNet": 11323875.0,
+      "price": 4065.94,
+      "pct": 5.31,
+      "amount": 5216394452.0,
+      "turnover": 2.84,
+      "open": 3908.08,
+      "preClose": 3860.97,
+      "mainNet": 377122784.0,
+      "rank": 2,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.1,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1588",
+      "name": "通信工程及服务",
+      "kind": "Industry board",
+      "price": 2526.13,
+      "pct": 4.53,
+      "amount": 4404076369.0,
+      "turnover": 6.15,
+      "open": 2449.9,
+      "preClose": 2416.67,
+      "mainNet": -22743328.0,
       "rank": 7,
       "passed": 2,
       "qualified": false,
@@ -205,16 +205,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1347",
-      "name": "纺织鞋类制造",
+      "code": "BK0736",
+      "name": "通信服务",
       "kind": "Industry board",
-      "price": 454.81,
-      "pct": 4.46,
-      "amount": 225124174.0,
-      "turnover": 0.51,
-      "open": 436.5,
-      "preClose": 435.41,
-      "mainNet": -3987281.0,
+      "price": 975.02,
+      "pct": 4.49,
+      "amount": 10870424556.0,
+      "turnover": 0.76,
+      "open": 943.84,
+      "preClose": 933.15,
+      "mainNet": 398389344.0,
       "rank": 8,
       "passed": 2,
       "qualified": false,
@@ -226,16 +226,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1343",
-      "name": "物业管理",
+      "code": "BK1454",
+      "name": "其他黑色家电",
       "kind": "Industry board",
-      "price": 1595.53,
-      "pct": 4.2,
-      "amount": 1193220484.0,
-      "turnover": 2.51,
-      "open": 1541.17,
-      "preClose": 1531.25,
-      "mainNet": 90326349.0,
+      "price": 2923.2,
+      "pct": 4.45,
+      "amount": 841886019.0,
+      "turnover": 2.12,
+      "open": 2811.73,
+      "preClose": 2798.67,
+      "mainNet": -1401234.0,
       "rank": 9,
       "passed": 2,
       "qualified": false,
@@ -247,16 +247,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1288",
-      "name": "金属新材料",
+      "code": "BK1385",
+      "name": "航天装备Ⅲ",
       "kind": "Industry board",
-      "price": 4598.9,
-      "pct": 3.7,
-      "amount": 12918943642.0,
-      "turnover": 4.19,
-      "open": 4395.88,
-      "preClose": 4434.65,
-      "mainNet": 554840400.0,
+      "price": 3855.35,
+      "pct": 4.33,
+      "amount": 6006144075.0,
+      "turnover": 2.22,
+      "open": 3730.32,
+      "preClose": 3695.3,
+      "mainNet": 351026848.0,
       "rank": 10,
       "passed": 2,
       "qualified": false,
@@ -268,16 +268,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1045",
-      "name": "房地产服务",
+      "code": "BK1232",
+      "name": "航天装备Ⅱ",
       "kind": "Industry board",
-      "price": 990.81,
-      "pct": 3.49,
-      "amount": 2855628322.0,
-      "turnover": 5.31,
-      "open": 959.88,
-      "preClose": 957.44,
-      "mainNet": 94557446.0,
+      "price": 3855.35,
+      "pct": 4.33,
+      "amount": 6006144075.0,
+      "turnover": 2.22,
+      "open": 3730.32,
+      "preClose": 3695.3,
+      "mainNet": 351026848.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -289,16 +289,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1027",
-      "name": "小金属",
+      "code": "BK1559",
+      "name": "餐饮",
       "kind": "Industry board",
-      "price": 2979.95,
-      "pct": 3.12,
-      "amount": 30988133519.0,
-      "turnover": 4.44,
-      "open": 2856.27,
-      "preClose": 2889.76,
-      "mainNet": 1266870368.0,
+      "price": 1199.17,
+      "pct": 4.18,
+      "amount": 291655878.0,
+      "turnover": 2.17,
+      "open": 1219.61,
+      "preClose": 1151.03,
+      "mainNet": 69020736.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -310,386 +310,7 @@
       "bigUpCount": 0
     }
   ],
-  "recommendations": [
-    {
-      "rank": 1,
-      "code": "002645",
-      "name": "华宏科技",
-      "market": "SZ",
-      "price": 13.5,
-      "pct": 5.3,
-      "amount": 799565018.65,
-      "turnover": 8.95,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK0578",
-        "name": "稀土永磁",
-        "passed": 5,
-        "score": 98.6
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Board turnover amount is active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "Main-rise pullback entry",
-        "timeWindow": "09:30-10:00",
-        "trigger": "Prefer controlled pullbacks near open/VWAP, not limit-up chasing.",
-        "priceRange": [
-          13.19,
-          13.38
-        ],
-        "quality": 13,
-        "priority": 3
-      },
-      "sellPlan": {
-        "targetPrice": 13.89,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 13.89,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 12.53,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz002645.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/002645/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    },
-    {
-      "rank": 2,
-      "code": "301323",
-      "name": "新莱福",
-      "market": "SZ",
-      "price": 57.18,
-      "pct": 6.44,
-      "amount": 189546397.54,
-      "turnover": 4.99,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK0578",
-        "name": "稀土永磁",
-        "passed": 5,
-        "score": 98.6
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Board turnover amount is active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "First pullback plan",
-        "timeWindow": "09:40-10:10",
-        "trigger": "Wait for the first lower-volume pullback after the initial push.",
-        "priceRange": [
-          55.87,
-          56.66
-        ],
-        "quality": 12,
-        "priority": 2
-      },
-      "sellPlan": {
-        "targetPrice": 60.17,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 60.17,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 53.08,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz301323.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/301323/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    },
-    {
-      "rank": 3,
-      "code": "300224",
-      "name": "正海磁材",
-      "market": "SZ",
-      "price": 13.45,
-      "pct": 2.2,
-      "amount": 1050632038.54,
-      "turnover": 8.46,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK0578",
-        "name": "稀土永磁",
-        "passed": 5,
-        "score": 98.6
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Board turnover amount is active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "Main-rise pullback entry",
-        "timeWindow": "09:30-10:00",
-        "trigger": "Prefer controlled pullbacks near open/VWAP, not limit-up chasing.",
-        "priceRange": [
-          13.14,
-          13.33
-        ],
-        "quality": 13,
-        "priority": 3
-      },
-      "sellPlan": {
-        "targetPrice": 14.15,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 14.15,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 12.74,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz300224.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/300224/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    },
-    {
-      "rank": 4,
-      "code": "600206",
-      "name": "有研新材",
-      "market": "SH",
-      "price": 45.24,
-      "pct": 3.08,
-      "amount": 6033723507.0,
-      "turnover": 15.89,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK0578",
-        "name": "稀土永磁",
-        "passed": 5,
-        "score": 98.6
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Board turnover amount is active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "Main-rise pullback entry",
-        "timeWindow": "09:30-10:00",
-        "trigger": "Prefer controlled pullbacks near open/VWAP, not limit-up chasing.",
-        "priceRange": [
-          44.2,
-          44.83
-        ],
-        "quality": 13,
-        "priority": 3
-      },
-      "sellPlan": {
-        "targetPrice": 47.16,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 47.16,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 42.34,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sh600206.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/600206/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    },
-    {
-      "rank": 5,
-      "code": "301531",
-      "name": "春光集团",
-      "market": "SZ",
-      "price": 40.0,
-      "pct": 6.24,
-      "amount": 427542297.98,
-      "turnover": 21.22,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK1618",
-        "name": "磁性材料",
-        "passed": 4,
-        "score": 82.9
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "First pullback plan",
-        "timeWindow": "09:40-10:10",
-        "trigger": "Wait for the first lower-volume pullback after the initial push.",
-        "priceRange": [
-          39.08,
-          39.64
-        ],
-        "quality": 12,
-        "priority": 2
-      },
-      "sellPlan": {
-        "targetPrice": 41.62,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 41.62,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 37.13,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz301531.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/301531/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    }
-  ],
+  "recommendations": [],
   "news": [
     {
       "source": "Eastmoney News",
@@ -705,8 +326,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "中国银河证券二〇二七年度策略会： 宏观政策将保持连续性稳定性 价值风格或有更大机会",
-      "url": "https://finance.eastmoney.com/a/202612023944600471.html",
+      "title": "华泰证券：政策信号有望推动风险偏好修复 看好券商板块修复机会",
+      "url": "https://finance.eastmoney.com/a/202612023945158529.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "中信证券：纺织服饰板块边际改善初现 低估值高股息托底",
+      "url": "https://finance.eastmoney.com/a/202612023945155637.html",
       "time": ""
     },
     {
@@ -729,8 +356,8 @@
     },
     {
       "source": "Yicai",
-      "title": "A股又现杠杆资金跑步入场，机构开始展望跨年行情杠杆比例提高首日，融资净流入572.65亿元。  昨天 21:06",
-      "url": "https://www.yicai.com/news/103463137.html",
+      "title": "A股四大指数集体高开，半导体、光刻机等板块涨幅居前市场逾2900股上涨。  3小时前",
+      "url": "https://www.yicai.com/news/103463611.html",
       "time": ""
     }
   ]
