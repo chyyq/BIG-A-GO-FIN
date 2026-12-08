@@ -1,45 +1,49 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-08T20:23:08.352955+08:00",
+    "generatedAt": "2026-12-08T20:40:29.617934+08:00",
     "tradingDate": "2026-12-08",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
     "sourceHealth": [
-      {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
+        "note": "OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/news/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 29.42
+    "runtimeSeconds": 65.28
   },
   "market": {
     "recommendationCount": 0,
-    "qualifiedBoardCount": 12
+    "qualifiedBoardCount": 0
   },
   "boards": [
     {
@@ -260,16 +264,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1074",
-      "name": "托育服务",
-      "kind": "Concept board",
-      "price": 811.69,
-      "pct": 6.32,
-      "amount": 681534871.0,
-      "turnover": 2.66,
-      "open": 766.02,
-      "preClose": 763.42,
-      "mainNet": 49728058.0,
+      "code": "BK1408",
+      "name": "机器人",
+      "kind": "Industry board",
+      "price": 8464.84,
+      "pct": 6.26,
+      "amount": 11256425609.0,
+      "turnover": 3.11,
+      "open": 7980.67,
+      "preClose": 7966.23,
+      "mainNet": 744849232.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -281,16 +285,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1408",
-      "name": "机器人",
+      "code": "BK1327",
+      "name": "分立器件",
       "kind": "Industry board",
-      "price": 8464.84,
-      "pct": 6.26,
-      "amount": 11256425609.0,
-      "turnover": 3.11,
-      "open": 7980.67,
-      "preClose": 7966.23,
-      "mainNet": 744849232.0,
+      "price": 11434.52,
+      "pct": 6.23,
+      "amount": 14711057353.0,
+      "turnover": 3.73,
+      "open": 10750.58,
+      "preClose": 10763.49,
+      "mainNet": 1396136320.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -312,7 +316,7 @@
     },
     {
       "source": "Yicai",
-      "title": "神州租车高管谈智驾普惠，L4级Robotaxi开始进入租车市场如何破局？  41分钟前",
+      "title": "神州租车高管谈智驾普惠，L4级Robotaxi开始进入租车市场如何破局？  1小时前",
       "url": "https://www.yicai.com/news/103473354.html",
       "time": ""
     },
@@ -320,12 +324,6 @@
       "source": "Yicai",
       "title": "11月销量前十仅一款燃油车“燃油加速萎缩、新能源韧性领跑”成为市场主线。  2小时前",
       "url": "https://www.yicai.com/news/103473284.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共111只个股涨停 这只量子科技概念股4连板人形机器人概念股夏厦精密2连板。一图速览今日连板股&gt;&gt;  4小时前",
-      "url": "https://www.yicai.com/news/103473016.html",
       "time": ""
     }
   ]
