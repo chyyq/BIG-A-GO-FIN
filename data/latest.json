@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-09T22:00:46.937516+08:00",
-    "tradingDate": "2026-12-09",
+    "generatedAt": "2026-12-10T06:32:00.927047+08:00",
+    "tradingDate": "2026-12-10",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 33.28
+    "runtimeSeconds": 19.1
   },
   "market": {
     "recommendationCount": 4,
@@ -646,20 +646,20 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "中邮证券黄付生：新质生产力加速接棒，明后年有望开启新增长周期",
-      "url": "https://finance.eastmoney.com/a/202612093951416981.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
-      "url": "https://finance.eastmoney.com/a/202612093951280112.html",
+      "title": "全球市场：美股三大指数近乎平收 半导体、加密货币概念股走强 美光科技涨超11%",
+      "url": "https://finance.eastmoney.com/a/202612103951605359.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
       "title": "东方财富证券开户",
       "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
