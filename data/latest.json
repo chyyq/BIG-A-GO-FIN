@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-10T23:31:57.269036+08:00",
+    "generatedAt": "2026-12-10T23:59:26.425641+08:00",
     "tradingDate": "2026-12-10",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 26.84
+    "runtimeSeconds": 27.7
   },
   "market": {
     "recommendationCount": 5,
@@ -712,6 +712,12 @@
     },
     {
       "source": "Eastmoney News",
+      "title": "美股三大指数均跌超1% 半导体板块下挫 美元指数创2025年4月以来最高水平",
+      "url": "https://finance.eastmoney.com/a/202612103952677231.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
       "title": "美国11月CPI同比增长3.7% 符合市场预期",
       "url": "https://finance.eastmoney.com/a/202612103952611754.html",
       "time": ""
@@ -726,12 +732,6 @@
       "source": "Eastmoney News",
       "title": "东方财富证券交易",
       "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     }
   ]
