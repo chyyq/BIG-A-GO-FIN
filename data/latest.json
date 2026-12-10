@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-10T23:59:26.425641+08:00",
-    "tradingDate": "2026-12-10",
+    "generatedAt": "2026-12-11T00:12:48.109723+08:00",
+    "tradingDate": "2026-12-11",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 27.7
+    "runtimeSeconds": 21.16
   },
   "market": {
     "recommendationCount": 5,
