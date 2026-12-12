@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-12T01:26:38.626746+08:00",
+    "generatedAt": "2026-12-12T08:35:44.456491+08:00",
     "tradingDate": "2026-12-12",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 28.11
+    "runtimeSeconds": 17.96
   },
   "market": {
     "recommendationCount": 5,
@@ -685,39 +685,51 @@
   ],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "中央经济工作会议暗藏投资主线 关注A股八大方向",
+      "url": "https://finance.eastmoney.com/a/202612113953290970.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "AI需求爆发带火RISC-V，规模应用还有多远RISC-V已占全球处理器市场25%的份额。  昨天 21:29",
-      "url": "https://www.yicai.com/news/103479312.html",
+      "source": "Eastmoney News",
+      "title": "突然宣布：下调韩国股市目标点位！大砍超40%！国际巨头集体出手 什么情况？",
+      "url": "https://finance.eastmoney.com/a/202612113953115161.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "国产大飞机承运旅客首破千万，产业链国产化走到哪一步了？若大飞机的“中国心”未来能真正投入运营，必将改写全球市场格局。  昨天 20:56",
-      "url": "https://www.yicai.com/news/103479225.html",
+      "source": "Eastmoney News",
+      "title": "A股重要调整 今日收市后生效",
+      "url": "https://finance.eastmoney.com/a/202612113953264364.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能。  昨天 19:41",
-      "url": "https://www.yicai.com/news/103479109.html",
+      "source": "Eastmoney News",
+      "title": "突然逆市拉升！3分钟涨停！电力板块集体异动",
+      "url": "https://finance.eastmoney.com/a/202612113953326369.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "全球抗疟资金缺口57.5亿美元现有资金仅满足2025年年度资金需求的38.2%  昨天 19:35",
-      "url": "https://www.yicai.com/news/103479086.html",
+      "source": "Eastmoney News",
+      "title": "A股三大指数集体收跌 大消费板块逆市走强",
+      "url": "https://finance.eastmoney.com/a/202612113953404649.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点推动全国统一大市场建设取得更大成效。  昨天 19:17",
-      "url": "https://www.yicai.com/news/103479076.html",
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球市场：纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
+      "url": "https://finance.eastmoney.com/a/202612123953943821.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行",
+      "url": "https://finance.eastmoney.com/a/202612123954140978.html",
       "time": ""
     }
   ]
