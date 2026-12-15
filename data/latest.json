@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-16T04:54:06.739693+08:00",
+    "generatedAt": "2026-12-16T05:01:31.409297+08:00",
     "tradingDate": "2026-12-16",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 24.67
+    "runtimeSeconds": 20.5
   },
   "market": {
     "recommendationCount": 5,
@@ -70,7 +70,7 @@
       "price": 18071.38,
       "pct": 3.62,
       "amount": 4624065212.0,
-      "turnover": 3.19,
+      "turnover": 3.16,
       "open": 17385.99,
       "preClose": 17439.64,
       "mainNet": 303150336.0,
@@ -94,7 +94,7 @@
       "price": 15768.98,
       "pct": 3.53,
       "amount": 5295087341.0,
-      "turnover": 0.94,
+      "turnover": 0.95,
       "open": 15235.04,
       "preClose": 15231.9,
       "mainNet": -241980992.0,
@@ -118,7 +118,7 @@
       "price": 2183.13,
       "pct": 3.42,
       "amount": 6587268356.0,
-      "turnover": 3.15,
+      "turnover": 3.18,
       "open": 2103.89,
       "preClose": 2110.93,
       "mainNet": 445722944.0,
@@ -142,7 +142,7 @@
       "price": 2183.13,
       "pct": 3.42,
       "amount": 6587268356.0,
-      "turnover": 3.15,
+      "turnover": 3.18,
       "open": 2103.89,
       "preClose": 2110.93,
       "mainNet": 445722944.0,
@@ -230,7 +230,7 @@
       "price": 1791.64,
       "pct": 2.5,
       "amount": 5001325955.0,
-      "turnover": 2.25,
+      "turnover": 2.28,
       "open": 1746.48,
       "preClose": 1747.96,
       "mainNet": 357164096.0,
@@ -251,7 +251,7 @@
       "price": 1791.64,
       "pct": 2.5,
       "amount": 5001325955.0,
-      "turnover": 2.25,
+      "turnover": 2.28,
       "open": 1746.48,
       "preClose": 1747.96,
       "mainNet": 357164096.0,
@@ -687,42 +687,6 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 机器人与半导体板块领涨",
-      "url": "https://finance.eastmoney.com/a/202612153955693250.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "算力产业链传来两则利好消息！A股大牛股最新公告！",
-      "url": "https://finance.eastmoney.com/a/202612153955998630.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "美股三大指数转跌 道指跌超1% 存储芯片板块走强 Anthropic创上市以来新高",
-      "url": "https://finance.eastmoney.com/a/202612153956107351.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -732,6 +696,24 @@
       "source": "Yicai",
       "title": "“长钱”加码一级市场，投早投小还有哪些顾虑虽然一级市场积极尝试S基金、并购等多样化的渠道，但实际进展仍不顺畅。  昨天 21:07",
       "url": "https://www.yicai.com/news/103483837.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "“一带一路”能源合作为光伏开拓新市场丨能源思考 组件出口可带动当期生产，电站建设和运营则为企业提供长期服务的机会。  昨天 20:28",
+      "url": "https://www.yicai.com/news/103483776.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "越南、印度，G20峰会首日特朗普宣布两项贸易相关安排市场对这两项贸易安排的反应谨慎。  昨天 20:01",
+      "url": "https://www.yicai.com/news/103483739.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "外资展望2027年中国资产：内需与投资支撑增长，AI投资转向盈利兑现企业盈利有望成为市场回报的主要来源。  昨天 19:30",
+      "url": "https://www.yicai.com/news/103483677.html",
       "time": ""
     }
   ]
