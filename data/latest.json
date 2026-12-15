@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-16T04:30:37.609780+08:00",
+    "generatedAt": "2026-12-16T04:54:06.739693+08:00",
     "tradingDate": "2026-12-16",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 22.14
+    "runtimeSeconds": 24.67
   },
   "market": {
     "recommendationCount": 5,
@@ -70,7 +70,7 @@
       "price": 18071.38,
       "pct": 3.62,
       "amount": 4624065212.0,
-      "turnover": 3.16,
+      "turnover": 3.19,
       "open": 17385.99,
       "preClose": 17439.64,
       "mainNet": 303150336.0,
@@ -94,7 +94,7 @@
       "price": 15768.98,
       "pct": 3.53,
       "amount": 5295087341.0,
-      "turnover": 0.95,
+      "turnover": 0.94,
       "open": 15235.04,
       "preClose": 15231.9,
       "mainNet": -241980992.0,
@@ -118,7 +118,7 @@
       "price": 2183.13,
       "pct": 3.42,
       "amount": 6587268356.0,
-      "turnover": 3.18,
+      "turnover": 3.15,
       "open": 2103.89,
       "preClose": 2110.93,
       "mainNet": 445722944.0,
@@ -142,7 +142,7 @@
       "price": 2183.13,
       "pct": 3.42,
       "amount": 6587268356.0,
-      "turnover": 3.18,
+      "turnover": 3.15,
       "open": 2103.89,
       "preClose": 2110.93,
       "mainNet": 445722944.0,
@@ -230,7 +230,7 @@
       "price": 1791.64,
       "pct": 2.5,
       "amount": 5001325955.0,
-      "turnover": 2.28,
+      "turnover": 2.25,
       "open": 1746.48,
       "preClose": 1747.96,
       "mainNet": 357164096.0,
@@ -251,7 +251,7 @@
       "price": 1791.64,
       "pct": 2.5,
       "amount": 5001325955.0,
-      "turnover": 2.28,
+      "turnover": 2.25,
       "open": 1746.48,
       "preClose": 1747.96,
       "mainNet": 357164096.0,
