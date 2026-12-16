@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-16T21:02:37.392973+08:00",
-    "tradingDate": "2026-12-16",
+    "generatedAt": "2026-12-17T02:04:38.649522+08:00",
+    "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 47.87
+    "runtimeSeconds": 22.02
   },
   "market": {
     "recommendationCount": 5,
@@ -712,14 +712,8 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "东吴证券芦哲解读中央经济工作会议：明年经济主线将转向内需接棒，消费有望温和复苏",
-      "url": "https://finance.eastmoney.com/a/202612163957069978.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "机构把脉2027年A股：中期不必悲观，但赚钱逻辑变了",
-      "url": "https://finance.eastmoney.com/a/202612163957057873.html",
+      "title": "深度解读：稳市机制首次写入中央经济工作会议年度部署，筑牢资本市场“稳”的制度根基",
+      "url": "https://finance.eastmoney.com/a/202612163957080738.html",
       "time": ""
     },
     {
@@ -730,14 +724,20 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "几十亿大单+超节点催化！A股又一次站回光里",
-      "url": "https://finance.eastmoney.com/a/202612163956964360.html",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     }
   ]
