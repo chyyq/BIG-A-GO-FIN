@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-16T20:53:58.165865+08:00",
+    "generatedAt": "2026-12-16T21:02:37.392973+08:00",
     "tradingDate": "2026-12-16",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 27.21
+    "runtimeSeconds": 47.87
   },
   "market": {
     "recommendationCount": 5,
@@ -712,20 +712,14 @@
     },
     {
       "source": "Eastmoney News",
+      "title": "东吴证券芦哲解读中央经济工作会议：明年经济主线将转向内需接棒，消费有望温和复苏",
+      "url": "https://finance.eastmoney.com/a/202612163957069978.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
       "title": "机构把脉2027年A股：中期不必悲观，但赚钱逻辑变了",
       "url": "https://finance.eastmoney.com/a/202612163957057873.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "解读中央经济工作会议|长江证券伍戈：稳增长政策效能将逐步显现",
-      "url": "https://finance.eastmoney.com/a/202612163957027158.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "解读中央经济工作会议|华西证券孙付：2027年主线是把政策力度转化为发展实效",
-      "url": "https://finance.eastmoney.com/a/202612163957027322.html",
       "time": ""
     },
     {
@@ -738,6 +732,12 @@
       "source": "Eastmoney News",
       "title": "几十亿大单+超节点催化！A股又一次站回光里",
       "url": "https://finance.eastmoney.com/a/202612163956964360.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     }
   ]
