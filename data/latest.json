@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-18T15:16:18.943014+08:00",
+    "generatedAt": "2026-12-18T15:35:30.450839+08:00",
     "tradingDate": "2026-12-18",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -39,7 +39,7 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 55.09
+    "runtimeSeconds": 46.25
   },
   "market": {
     "recommendationCount": 0,
@@ -185,7 +185,7 @@
       "price": 3129.27,
       "pct": 1.77,
       "amount": 13433474342.0,
-      "turnover": 1.86,
+      "turnover": 1.84,
       "open": 3128.46,
       "preClose": 3074.76,
       "mainNet": 599563808.0,
@@ -290,7 +290,7 @@
       "price": 1430.0,
       "pct": 1.47,
       "amount": 1269732448.0,
-      "turnover": 3.74,
+      "turnover": 3.94,
       "open": 1426.51,
       "preClose": 1409.3,
       "mainNet": 90377487.0,
