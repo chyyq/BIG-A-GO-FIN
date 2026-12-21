@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-21T15:29:07.046151+08:00",
+    "generatedAt": "2026-12-21T15:55:42.568686+08:00",
     "tradingDate": "2026-12-21",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -38,7 +38,7 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 50.47
+    "runtimeSeconds": 46.49
   },
   "market": {
     "recommendationCount": 0,
@@ -75,7 +75,7 @@
       "price": 982.99,
       "pct": 8.45,
       "amount": 46175868128.0,
-      "turnover": 3.69,
+      "turnover": 4.15,
       "open": 920.57,
       "preClose": 906.4,
       "mainNet": 4870401280.0,
@@ -273,7 +273,7 @@
       "price": 4515.45,
       "pct": 6.53,
       "amount": 95940188722.0,
-      "turnover": 3.45,
+      "turnover": 3.59,
       "open": 4292.6,
       "preClose": 4238.75,
       "mainNet": 6945620736.0,
@@ -312,51 +312,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "AI威胁不断升级 网安板块迎来“新黄金时代”？美银点名七大受益股",
-      "url": "https://finance.eastmoney.com/a/202612213960104942.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收涨 逾4700只股飘红 软件开发板块爆发",
-      "url": "https://finance.eastmoney.com/a/202612213960172374.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "网络安全板块掀涨停潮 背后原因有哪些？",
-      "url": "https://finance.eastmoney.com/a/202612213960160242.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "机构上调明年DRAM价格预期 料市场规模破万亿美元",
-      "url": "https://finance.eastmoney.com/a/202612213960125753.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "title": "连板股追踪丨A股今日共92只个股涨停 这只端侧AI概念股4连板网络安全概念股太极股份、海能达3连板。一图速览今日连板股&gt;&gt;  29分钟前",
+      "url": "https://www.yicai.com/news/103499512.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "收盘｜创业板指涨1.15% 网络安全板块爆发全市场超4700只个股上涨。  34分钟前",
+      "url": "https://www.yicai.com/news/103499493.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "陶冬：美元还能升多久美国经济表现强于欧洲和日本，市场预期更长的紧缩周期，支持美元汇率的短期走强。  38分钟前",
+      "url": "https://www.yicai.com/news/103499499.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "LPR平稳收官！2026全年“原地不动”，2027年会降吗？“市场要降低对总量工具使用频次、幅度的预期。”  4小时前",
+      "url": "https://www.yicai.com/news/103499161.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "稳“鉴”成长·聚“星”同嘉，第三届“未来20·A股上市公司成长力年会”即将启幕  4小时前",
+      "url": "https://www.yicai.com/news/103499127.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "汇正财经2027年度策略会圆满落幕，解析科技产业发展与资本市场新机遇  4小时前",
+      "url": "https://www.yicai.com/news/103499091.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "AI安全指数冲高、多股涨停，头部模型厂商动态点燃板块热度产业趋势与股价兑现仍需区分。  4小时前",
+      "url": "https://www.yicai.com/news/103499043.html",
       "time": ""
     }
   ]
