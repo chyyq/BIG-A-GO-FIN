@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T15:59:01.872295+08:00",
+    "generatedAt": "2026-12-22T16:18:32.095840+08:00",
     "tradingDate": "2026-12-22",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 19.17
+    "runtimeSeconds": 25.16
   },
   "market": {
     "recommendationCount": 5,
@@ -45,7 +45,7 @@
       "price": 433.08,
       "pct": 3.85,
       "amount": 15324843161.0,
-      "turnover": 22.42,
+      "turnover": 12.04,
       "open": 442.53,
       "preClose": 417.02,
       "mainNet": -914320144.0,
@@ -70,7 +70,7 @@
       "price": 118.65,
       "pct": 4.39,
       "amount": 6961075342.0,
-      "turnover": 14.95,
+      "turnover": 9.49,
       "open": 118.64,
       "preClose": 113.66,
       "mainNet": -176111216.0,
@@ -685,51 +685,45 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "德银调查：网络安全威胁成为2027年全球市场首要风险",
-      "url": "https://finance.eastmoney.com/a/202612213960237831.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "2026科技金融报告｜专访田轩：包容的一级市场需要“不太积极”的二级市场",
-      "url": "https://finance.eastmoney.com/a/202612223961219722.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
-      "url": "https://finance.eastmoney.com/a/202612223961214660.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "内存供需明年拐点将现？机构：DRAM市场或供过于求",
-      "url": "https://finance.eastmoney.com/a/202612223961209879.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "title": "武汉企业新突破有望帮机器人实现“指间转笔”相关细分行业的市场空间可达300亿-1000亿元  20分钟前",
+      "url": "https://www.yicai.com/news/103501539.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "电力市场价格操纵手法曝光随着全国统一电力市场建设的持续推进，监管部门对交易乱象的整治也在持续加码。  20分钟前",
+      "url": "https://www.yicai.com/news/103501495.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共36只个股涨停 这只人形机器人股4连板人形机器人概念股粤宏远A收获4连板。一图速览今日连板股&gt;&gt;  34分钟前",
+      "url": "https://www.yicai.com/news/103501503.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "会稽山再换“啤酒”主帅，股价未续“四连板”疯狂，市场观望会稽山又选了一个“啤酒人”当总经理。  3小时前",
+      "url": "https://www.yicai.com/news/103501088.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "壹快评｜中央要求慎出“有收缩效应的增量政策”，有何深意释放了“稳就业、稳企业、稳市场、稳预期”的信号。  5小时前",
+      "url": "https://www.yicai.com/news/103500891.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "A股四大指数集体低开，减肥药、转基因概念股表现活跃贵金属、汽车整车、半导体板块走低。  6小时前",
+      "url": "https://www.yicai.com/news/103500699.html",
       "time": ""
     }
   ]
