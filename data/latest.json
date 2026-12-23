@@ -1,14 +1,14 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T15:53:24.926567+08:00",
+    "generatedAt": "2026-12-23T16:08:06.917113+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://4.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1514%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -35,13 +35,15 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 35.47
+    "runtimeSeconds": 63.52
   },
   "market": {
-    "recommendationCount": 1,
-    "qualifiedBoardCount": 1
+    "recommendationCount": 0,
+    "qualifiedBoardCount": 0
   },
   "boards": [
     {
@@ -55,53 +57,6 @@
       "open": 666.25,
       "preClose": 665.1,
       "mainNet": 293299628.0,
-      "rank": 2,
-      "passed": 4,
-      "qualified": true,
-      "score": 82.9,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Limit-up or large-gain members are active",
-        "Leader stocks are visible",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 1,
-      "bigUpCount": 1
-    },
-    {
-      "code": "BK1630",
-      "name": "昨日首板",
-      "kind": "Concept board",
-      "price": 16995.45,
-      "pct": 2.25,
-      "amount": 9886977671.0,
-      "turnover": 9.91,
-      "open": 16947.54,
-      "preClose": 16622.21,
-      "mainNet": -164585280.0,
-      "rank": 5,
-      "passed": 3,
-      "qualified": false,
-      "score": 65.45,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Board turnover amount is active",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1645",
-      "name": "昨日打二板以上表现",
-      "kind": "Concept board",
-      "price": 77371.21,
-      "pct": 5.09,
-      "amount": 7594112340.0,
-      "turnover": 21.25,
-      "open": 73351.9,
-      "preClose": 73622.98,
-      "mainNet": -71051456.0,
       "rank": 1,
       "passed": 2,
       "qualified": false,
@@ -124,10 +79,10 @@
       "open": 3761.76,
       "preClose": 3759.91,
       "mainNet": 465440891.0,
-      "rank": 3,
+      "rank": 2,
       "passed": 2,
       "qualified": false,
-      "score": 49.75,
+      "score": 50.1,
       "criteria": [
         "Board rank is strong or improving",
         "Board momentum is positive"
@@ -146,10 +101,10 @@
       "open": 1303.86,
       "preClose": 1339.4,
       "mainNet": 72337653.0,
-      "rank": 4,
+      "rank": 3,
       "passed": 2,
       "qualified": false,
-      "score": 49.4,
+      "score": 49.75,
       "criteria": [
         "Board rank is strong or improving",
         "Board momentum is positive"
@@ -168,10 +123,10 @@
       "open": 416.93,
       "preClose": 420.51,
       "mainNet": 3607966.0,
-      "rank": 6,
+      "rank": 4,
       "passed": 2,
       "qualified": false,
-      "score": 48.7,
+      "score": 49.4,
       "criteria": [
         "Board rank is strong or improving",
         "Board momentum is positive"
@@ -190,12 +145,13 @@
       "open": 963.35,
       "preClose": 959.88,
       "mainNet": 283801075.0,
-      "rank": 7,
+      "rank": 5,
       "passed": 2,
       "qualified": false,
-      "score": 41,
+      "score": 49.05,
       "criteria": [
-        "Board is near the top of today's movers"
+        "Board rank is strong or improving",
+        "Board momentum is positive"
       ],
       "limitUpCount": 0,
       "bigUpCount": 0
@@ -211,33 +167,13 @@
       "open": 492.4,
       "preClose": 490.95,
       "mainNet": 5069968.0,
-      "rank": 8,
+      "rank": 6,
       "passed": 2,
       "qualified": false,
-      "score": 40,
+      "score": 48.7,
       "criteria": [
-        "Board is near the top of today's movers"
-      ],
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1050",
-      "name": "昨日涨停_含一字",
-      "kind": "Concept board",
-      "price": 463.98,
-      "pct": 1.41,
-      "amount": 23444876953.0,
-      "turnover": 11.56,
-      "open": 463.12,
-      "preClose": 457.54,
-      "mainNet": -971212640.0,
-      "rank": 9,
-      "passed": 2,
-      "qualified": false,
-      "score": 39,
-      "criteria": [
-        "Board is near the top of today's movers"
+        "Board rank is strong or improving",
+        "Board momentum is positive"
       ],
       "limitUpCount": 0,
       "bigUpCount": 0
@@ -253,10 +189,10 @@
       "open": 1701.28,
       "preClose": 1704.74,
       "mainNet": -155509968.0,
-      "rank": 10,
+      "rank": 7,
       "passed": 2,
       "qualified": false,
-      "score": 38,
+      "score": 41,
       "criteria": [
         "Board is near the top of today's movers"
       ],
@@ -274,10 +210,10 @@
       "open": 3668.81,
       "preClose": 3679.7,
       "mainNet": -239224880.0,
-      "rank": 11,
+      "rank": 8,
       "passed": 2,
       "qualified": false,
-      "score": 37,
+      "score": 40,
       "criteria": [
         "Board is near the top of today's movers"
       ],
@@ -295,6 +231,69 @@
       "open": 4538.67,
       "preClose": 4550.25,
       "mainNet": -783654656.0,
+      "rank": 9,
+      "passed": 2,
+      "qualified": false,
+      "score": 39,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK0475",
+      "name": "银行Ⅱ",
+      "kind": "Industry board",
+      "price": 4604.07,
+      "pct": 1.18,
+      "amount": 33770766571.0,
+      "turnover": 0.28,
+      "open": 4538.67,
+      "preClose": 4550.25,
+      "mainNet": -783654656.0,
+      "rank": 10,
+      "passed": 2,
+      "qualified": false,
+      "score": 38,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1610",
+      "name": "股份制银行Ⅲ",
+      "kind": "Industry board",
+      "price": 2590.56,
+      "pct": 1.13,
+      "amount": 11647233588.0,
+      "turnover": 0.41,
+      "open": 2552.69,
+      "preClose": 2561.7,
+      "mainNet": -239646160.0,
+      "rank": 11,
+      "passed": 2,
+      "qualified": false,
+      "score": 37,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1358",
+      "name": "保险Ⅲ",
+      "kind": "Industry board",
+      "price": 1309.18,
+      "pct": 1.12,
+      "amount": 5318339248.0,
+      "turnover": 0.27,
+      "open": 1290.0,
+      "preClose": 1294.62,
+      "mainNet": 219373136.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -306,99 +305,23 @@
       "bigUpCount": 0
     }
   ],
-  "recommendations": [
-    {
-      "rank": 1,
-      "code": "002069",
-      "name": "獐子岛",
-      "market": "SZ",
-      "price": 3.68,
-      "pct": 2.22,
-      "amount": 211323587.92,
-      "turnover": 8.04,
-      "confidence": 94,
-      "winRate": 94,
-      "board": {
-        "code": "BK1514",
-        "name": "水产养殖",
-        "passed": 4,
-        "score": 82.9
-      },
-      "criteria": {
-        "board": [
-          "Board rank is strong or improving",
-          "Limit-up or large-gain members are active",
-          "Leader stocks are visible",
-          "Board momentum is positive"
-        ],
-        "stock": [
-          "Board is in main-rising condition",
-          "Stock volume is rising but not exhausted",
-          "Main capital flow is positive",
-          "Turnover is active",
-          "Gain is below chase-risk zone",
-          "Price holds above opening area"
-        ]
-      },
-      "buyPlan": {
-        "type": "Main-rise pullback entry",
-        "timeWindow": "09:30-10:00",
-        "trigger": "Prefer controlled pullbacks near open/VWAP, not limit-up chasing.",
-        "priceRange": [
-          3.6,
-          3.65
-        ],
-        "quality": 13,
-        "priority": 3
-      },
-      "sellPlan": {
-        "targetPrice": 3.8,
-        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
-        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
-        "takeProfit": 3.8,
-        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
-      },
-      "stopPlan": {
-        "stopLoss": 3.55,
-        "rules": [
-          "Lose VWAP and fail to recover within 10 minutes",
-          "Break the entry trigger or intraday platform low",
-          "Single-stock loss should stay within 5%"
-        ]
-      },
-      "sourceLinks": [
-        {
-          "name": "Eastmoney quote",
-          "url": "https://quote.eastmoney.com/sz002069.html"
-        },
-        {
-          "name": "10jqka stock page",
-          "url": "https://stockpage.10jqka.com.cn/002069/"
-        },
-        {
-          "name": "Yicai news",
-          "url": "https://www.yicai.com/news/"
-        }
-      ],
-      "sparkline": []
-    }
-  ],
+  "recommendations": [],
   "news": [
     {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  20分钟前",
+      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  39分钟前",
       "url": "https://www.yicai.com/news/103503401.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  33分钟前",
+      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  52分钟前",
       "url": "https://www.yicai.com/news/103503341.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  38分钟前",
+      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  57分钟前",
       "url": "https://www.yicai.com/news/103503317.html",
       "time": ""
     },
@@ -412,12 +335,6 @@
       "source": "Yicai",
       "title": "沪指跌0.29%，油气板块活跃盘面上，稀土永磁概念活跃。  6小时前",
       "url": "https://www.yicai.com/news/103502653.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "“词元税”要来了？英国焦虑1100亿英镑财政缺口，向AI征税到底难在哪十年后，AI可能给英国公共财政造成相当于英国GDP 3%的资金缺口。  6小时前",
-      "url": "https://www.yicai.com/news/103502465.html",
       "time": ""
     }
   ]
