@@ -1,14 +1,14 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T15:28:41.061707+08:00",
+    "generatedAt": "2026-12-23T15:53:24.926567+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "sourceHealth": [
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
+        "url": "https://4.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1514%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
         "note": "OK"
       },
       {
@@ -20,14 +20,14 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
@@ -35,16 +35,39 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 38.85
+    "runtimeSeconds": 35.47
   },
   "market": {
-    "recommendationCount": 0,
-    "qualifiedBoardCount": 0
+    "recommendationCount": 1,
+    "qualifiedBoardCount": 1
   },
   "boards": [
+    {
+      "code": "BK1514",
+      "name": "水产养殖",
+      "kind": "Industry board",
+      "price": 688.42,
+      "pct": 3.51,
+      "amount": 1257140816.0,
+      "turnover": 11.69,
+      "open": 666.25,
+      "preClose": 665.1,
+      "mainNet": 293299628.0,
+      "rank": 2,
+      "passed": 4,
+      "qualified": true,
+      "score": 82.9,
+      "criteria": [
+        "Board rank is strong or improving",
+        "Limit-up or large-gain members are active",
+        "Leader stocks are visible",
+        "Board momentum is positive"
+      ],
+      "limitUpCount": 1,
+      "bigUpCount": 1
+    },
     {
       "code": "BK1630",
       "name": "昨日首板",
@@ -83,28 +106,6 @@
       "passed": 2,
       "qualified": false,
       "score": 50.45,
-      "criteria": [
-        "Board rank is strong or improving",
-        "Board momentum is positive"
-      ],
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1514",
-      "name": "水产养殖",
-      "kind": "Industry board",
-      "price": 688.42,
-      "pct": 3.51,
-      "amount": 1257140816.0,
-      "turnover": 11.69,
-      "open": 666.25,
-      "preClose": 665.1,
-      "mainNet": 293299628.0,
-      "rank": 2,
-      "passed": 2,
-      "qualified": false,
-      "score": 50.1,
       "criteria": [
         "Board rank is strong or improving",
         "Board momentum is positive"
@@ -305,48 +306,118 @@
       "bigUpCount": 0
     }
   ],
-  "recommendations": [],
+  "recommendations": [
+    {
+      "rank": 1,
+      "code": "002069",
+      "name": "獐子岛",
+      "market": "SZ",
+      "price": 3.68,
+      "pct": 2.22,
+      "amount": 211323587.92,
+      "turnover": 8.04,
+      "confidence": 94,
+      "winRate": 94,
+      "board": {
+        "code": "BK1514",
+        "name": "水产养殖",
+        "passed": 4,
+        "score": 82.9
+      },
+      "criteria": {
+        "board": [
+          "Board rank is strong or improving",
+          "Limit-up or large-gain members are active",
+          "Leader stocks are visible",
+          "Board momentum is positive"
+        ],
+        "stock": [
+          "Board is in main-rising condition",
+          "Stock volume is rising but not exhausted",
+          "Main capital flow is positive",
+          "Turnover is active",
+          "Gain is below chase-risk zone",
+          "Price holds above opening area"
+        ]
+      },
+      "buyPlan": {
+        "type": "Main-rise pullback entry",
+        "timeWindow": "09:30-10:00",
+        "trigger": "Prefer controlled pullbacks near open/VWAP, not limit-up chasing.",
+        "priceRange": [
+          3.6,
+          3.65
+        ],
+        "quality": 13,
+        "priority": 3
+      },
+      "sellPlan": {
+        "targetPrice": 3.8,
+        "targetTime": "Intraday 10:00-14:30; extend to next morning only if the board stays strong.",
+        "strategy": "Take profit in batches near target, on intraday weakness, or if the board cools down.",
+        "takeProfit": 3.8,
+        "timeWindow": "Intraday 10:00-14:30; extend to next morning only if the board stays strong."
+      },
+      "stopPlan": {
+        "stopLoss": 3.55,
+        "rules": [
+          "Lose VWAP and fail to recover within 10 minutes",
+          "Break the entry trigger or intraday platform low",
+          "Single-stock loss should stay within 5%"
+        ]
+      },
+      "sourceLinks": [
+        {
+          "name": "Eastmoney quote",
+          "url": "https://quote.eastmoney.com/sz002069.html"
+        },
+        {
+          "name": "10jqka stock page",
+          "url": "https://stockpage.10jqka.com.cn/002069/"
+        },
+        {
+          "name": "Yicai news",
+          "url": "https://www.yicai.com/news/"
+        }
+      ],
+      "sparkline": []
+    }
+  ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "稳市资金托底力度有多大？宽基ETF放量50% 连续14天净流入",
-      "url": "https://finance.eastmoney.com/a/202612233962137794.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  20分钟前",
+      "url": "https://www.yicai.com/news/103503401.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "Yicai",
+      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  33分钟前",
+      "url": "https://www.yicai.com/news/103503341.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "八年缩水超八成，证券经纪人退潮",
-      "url": "https://finance.eastmoney.com/a/202612233962246582.html",
+      "source": "Yicai",
+      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  38分钟前",
+      "url": "https://www.yicai.com/news/103503317.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "上证研究 | 健全“长钱长投”制度生态 增强资本市场内在稳定性",
-      "url": "https://finance.eastmoney.com/a/202612233962213070.html",
+      "source": "Yicai",
+      "title": "英伟达结束四连涨，黄仁勋回归后首次访谈尚未挽回市场信心新商业模式待考证，继续面临审查风险。  4小时前",
+      "url": "https://www.yicai.com/news/103502846.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨",
-      "url": "https://finance.eastmoney.com/a/202612233962261155.html",
+      "source": "Yicai",
+      "title": "沪指跌0.29%，油气板块活跃盘面上，稀土永磁概念活跃。  6小时前",
+      "url": "https://www.yicai.com/news/103502653.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "“词元税”要来了？英国焦虑1100亿英镑财政缺口，向AI征税到底难在哪十年后，AI可能给英国公共财政造成相当于英国GDP 3%的资金缺口。  6小时前",
+      "url": "https://www.yicai.com/news/103502465.html",
       "time": ""
     }
   ]
