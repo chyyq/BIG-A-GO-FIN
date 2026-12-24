@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-24T15:54:25.366075+08:00",
+    "generatedAt": "2026-12-24T16:06:15.876611+08:00",
     "tradingDate": "2026-12-24",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 50.54
+    "runtimeSeconds": 24.37
   },
   "market": {
     "recommendationCount": 5,
@@ -687,42 +687,6 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "A股市值年终洗牌：长鑫科技空降、银行军团扩容、宁王跌出前十",
-      "url": "https://finance.eastmoney.com/a/202612243962881088.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收涨 成交额仅1.2万亿 机器人板块大涨",
-      "url": "https://finance.eastmoney.com/a/202612243963314698.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全国住房城乡建设工作会议：努力稳住房地产市场 完善住房需求支持政策",
-      "url": "https://finance.eastmoney.com/a/202612243963226785.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -730,8 +694,38 @@
     },
     {
       "source": "Yicai",
-      "title": "收盘｜沪指涨0.14% 机器人产业链领涨沪深两市成交额1.2万亿，刷新年内新低，较上一个交易日缩量1127亿。  10分钟前",
+      "title": "收盘｜沪指涨0.14% 机器人产业链领涨沪深两市成交额1.2万亿，刷新年内新低，较上一个交易日缩量1127亿。  21分钟前",
       "url": "https://www.yicai.com/news/103505246.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共66只个股涨停 这只机器人概念股3连板网络安全概念股东信和平、恒宝股份2连板。一图速览今日连板股&gt;&gt;  30分钟前",
+      "url": "https://www.yicai.com/news/103505328.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "姚洋：中国企业创新进入新周期，科技原始创新需要更完备的资本市场  3小时前",
+      "url": "https://www.yicai.com/news/103504965.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值  3小时前",
+      "url": "https://www.yicai.com/news/103504960.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "A股四大指数开盘多数上涨，通信设备、网络安全等板块表现活跃市场逾3200股上涨。  6小时前",
+      "url": "https://www.yicai.com/news/103504512.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "芯片股反攻，道指重回50000点！英伟达涨超4%，稀土板块上演过山车，金银V型反转，特朗普发声原油重挫3%道指重回50000点。  9小时前",
+      "url": "https://www.yicai.com/news/103504217.html",
       "time": ""
     }
   ]
