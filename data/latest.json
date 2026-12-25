@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-25T15:47:49.991124+08:00",
+    "generatedAt": "2026-12-25T16:08:18.434384+08:00",
     "tradingDate": "2026-12-25",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 22.02
+    "runtimeSeconds": 17.78
   },
   "market": {
     "recommendationCount": 5,
@@ -687,51 +687,39 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "浙江宣传：搞好股市也是捂好千家万户的钱袋子",
-      "url": "https://finance.eastmoney.com/a/202612253963766461.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中一签赚超11万元 A股再现“大肉签”",
-      "url": "https://finance.eastmoney.com/a/202612253964187897.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共29只个股涨停 天融信2连板连板股追踪丨A股今日共29只个股涨停 天融信2连板  24分钟前",
+      "url": "https://www.yicai.com/news/103507222.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "科技歇脚、红利接棒 银行板块迎来定价重估(附股)",
-      "url": "https://finance.eastmoney.com/a/202612253964231714.html",
+      "source": "Yicai",
+      "title": "收盘｜上证指数跌0.72% 影视院线板块走低沪深两市成交额1.23万亿，较上一个交易日放量282亿。  41分钟前",
+      "url": "https://www.yicai.com/news/103507173.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "Yicai",
+      "title": "深交所正式发布深化创业板改革首批配套业务规则  51分钟前",
+      "url": "https://www.yicai.com/news/103507164.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "谁拿了大结果？谁最烧心？速览2026年A股表现",
-      "url": "https://topic.eastmoney.com/detail/zbscpd2026.html",
+      "source": "Yicai",
+      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益财政部部署2027年更加积极有效的财政政策  3小时前",
+      "url": "https://www.yicai.com/news/103506830.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "东方财富证券陈果拆解2027年A股结构性行情框架：从“博弈景气胜率”到“赚取估值赔率”",
-      "url": "https://finance.eastmoney.com/a/202612253964303213.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收跌 成交额仅1.23万亿 稀土板块逆市大涨",
-      "url": "https://finance.eastmoney.com/a/202612253964307781.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "source": "Yicai",
+      "title": "A股四大指数集体低开，稀土、网络安全板块逆势活跃盘面上，数字经济、存储芯片等板块走低。  6小时前",
+      "url": "https://www.yicai.com/news/103506457.html",
       "time": ""
     }
   ]
