@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-29T16:32:18.045986+08:00",
+    "generatedAt": "2026-12-29T16:50:37.271649+08:00",
     "tradingDate": "2026-12-29",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 24.84
+    "runtimeSeconds": 25.0
   },
   "market": {
     "recommendationCount": 5,
@@ -70,7 +70,7 @@
       "price": 992.52,
       "pct": 5.99,
       "amount": 57022746734.0,
-      "turnover": 5.03,
+      "turnover": 4.91,
       "open": 927.46,
       "preClose": 936.39,
       "mainNet": 4447748864.0,
@@ -120,7 +120,7 @@
       "price": 4451.54,
       "pct": 5.54,
       "amount": 106980848628.0,
-      "turnover": 3.73,
+      "turnover": 3.69,
       "open": 4192.36,
       "preClose": 4217.77,
       "mainNet": 6567607552.0,
@@ -169,7 +169,7 @@
       "price": 80090.24,
       "pct": 5.73,
       "amount": 2980384279.0,
-      "turnover": 29.41,
+      "turnover": 19.11,
       "open": 74977.22,
       "preClose": 75750.56,
       "mainNet": 126080432.0,
@@ -697,14 +697,14 @@
   "news": [
     {
       "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "title": "沪指小幅收涨 三市成交额不足1.2万亿 网络安全概念掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612293966728728.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "沪指小幅收涨 三市成交额不足1.2万亿 网络安全概念掀涨停潮",
-      "url": "https://finance.eastmoney.com/a/202612293966728728.html",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
       "time": ""
     },
     {
