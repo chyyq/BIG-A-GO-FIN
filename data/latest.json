@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-29T16:58:39.553170+08:00",
+    "generatedAt": "2026-12-29T23:50:39.905155+08:00",
     "tradingDate": "2026-12-29",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 22.33
+    "runtimeSeconds": 33.38
   },
   "market": {
     "recommendationCount": 5,
@@ -696,30 +696,6 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "沪指小幅收涨 三市成交额不足1.2万亿 网络安全概念掀涨停潮",
-      "url": "https://finance.eastmoney.com/a/202612293966728728.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -727,14 +703,20 @@
     },
     {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共69只个股涨停 这只网络安全概念股4连板机器人概念股秦川机床、日发精机2连板。一图速览今日连板股&gt;&gt;  1小时前",
-      "url": "https://www.yicai.com/news/103511733.html",
+      "title": "“假降解”该退场了，可降解塑料袋新国标2027年起实施将标识纳入降解性能要求，以解决此前“假降解”产品充斥市场等问题。  2小时前",
+      "url": "https://www.yicai.com/news/103512432.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "收盘｜沪指涨0.25% 网络安全板块大涨全市场超3400只个股上涨。  1小时前",
-      "url": "https://www.yicai.com/news/103511713.html",
+      "title": "央行长短工具齐发 ，护资金面平稳跨年央行仍将延续中长期工具灵活调控、短端适时补位的操作思路。  3小时前",
+      "url": "https://www.yicai.com/news/103512331.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "长债“高票息”失灵，美债六年五度跑输现金2026年美债市场呈现期限越长、价格承受压力越大的分化格局。  3小时前",
+      "url": "https://www.yicai.com/news/103512328.html",
       "time": ""
     }
   ]
