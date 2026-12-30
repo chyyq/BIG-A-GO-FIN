@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T16:41:38.222904+08:00",
+    "generatedAt": "2026-12-30T16:52:20.548758+08:00",
     "tradingDate": "2026-12-30",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -31,7 +31,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 22.71
+    "runtimeSeconds": 25.85
   },
   "market": {
     "recommendationCount": 5,
@@ -689,6 +689,42 @@
   ],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
+      "url": "https://finance.eastmoney.com/a/202612293966856957.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "申万宏源傅静涛：创业板做市商制度正式落地 增强创业板内在稳定性",
+      "url": "https://finance.eastmoney.com/a/202612303968004788.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -696,20 +732,8 @@
     },
     {
       "source": "Yicai",
-      "title": "网约车市场治理如何兼顾效率与公平兼顾乘客出行可及、司机劳动保障、平台经营边界、稀缺资源收益不被少数主体独占等。  27分钟前",
-      "url": "https://www.yicai.com/news/103513768.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共49只个股涨停 这只房地产股3连板网络安全概念股启明星辰2连板。一图速览今日连板股&gt;&gt;  1小时前",
-      "url": "https://www.yicai.com/news/103513726.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "单抗类生物药首次全国集采，三款销量冠军意外丢标产品落选集采，公立医院市场将面临丢失。  4小时前",
-      "url": "https://www.yicai.com/news/103513363.html",
+      "title": "一份保理合同背后的产业链畅通 ——贵州银行依托供应链金融激活产业链资金脉络  13分钟前",
+      "url": "https://www.yicai.com/news/103513851.html",
       "time": ""
     }
   ]
