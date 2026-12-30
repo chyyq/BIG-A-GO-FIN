@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T16:52:20.548758+08:00",
+    "generatedAt": "2026-12-30T23:16:58.427331+08:00",
     "tradingDate": "2026-12-30",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 25.85
+    "runtimeSeconds": 21.43
   },
   "market": {
     "recommendationCount": 5,
@@ -690,8 +690,14 @@
   "news": [
     {
       "source": "Eastmoney News",
-      "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
-      "url": "https://finance.eastmoney.com/a/202612293966856957.html",
+      "title": "“国家队”最新发声：坚定看好中国资本市场",
+      "url": "https://finance.eastmoney.com/a/202612303968112318.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
       "time": ""
     },
     {
@@ -702,14 +708,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "申万宏源傅静涛：创业板做市商制度正式落地 增强创业板内在稳定性",
-      "url": "https://finance.eastmoney.com/a/202612303968004788.html",
+      "title": "8只千元股年末只剩1只，2026年A股市场正在给“贵”重新定价",
+      "url": "https://finance.eastmoney.com/a/202612303968412684.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
-      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
+      "title": "美股三大指数涨跌不一 网络安全板块走强 国际原油价格下挫",
+      "url": "https://finance.eastmoney.com/a/202612303968397772.html",
       "time": ""
     },
     {
@@ -722,18 +728,6 @@
       "source": "Eastmoney News",
       "title": "东方财富证券交易",
       "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "一份保理合同背后的产业链畅通 ——贵州银行依托供应链金融激活产业链资金脉络  13分钟前",
-      "url": "https://www.yicai.com/news/103513851.html",
       "time": ""
     }
   ]
