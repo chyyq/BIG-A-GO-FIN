@@ -1,45 +1,41 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T16:51:06.067093+08:00",
+    "generatedAt": "2026-12-31T23:25:59.392919+08:00",
     "tradingDate": "2026-12-31",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
     "sourceHealth": [
-      {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
       {
         "name": "Eastmoney",
         "ok": true,
         "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK0655%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
-        "note": "Previous successful source status retained during fallback."
+        "note": "OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/news/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       }
     ],
-    "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
-    ],
-    "runtimeSeconds": 23.11
+    "errors": [],
+    "runtimeSeconds": 26.57
   },
   "market": {
     "recommendationCount": 5,
-    "qualifiedBoardCount": 12
+    "qualifiedBoardCount": 6
   },
   "boards": [
     {
@@ -709,14 +705,26 @@
     },
     {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共81只个股涨停 这只网络安全股3连板网络安全概念股中新赛克3连板。一图速览今日连板股&gt;&gt;  51分钟前",
-      "url": "https://www.yicai.com/news/103515452.html",
+      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑”对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。  30分钟前",
+      "url": "https://www.yicai.com/news/103516197.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "收盘｜沪指涨0.76%重回3600点 数据安全概念活跃全市场超4700只个股收涨。  1小时前",
-      "url": "https://www.yicai.com/news/103515504.html",
+      "title": "如何破解供应链金融痛点？国有大行加速AI应用落地如何通过AI打通物流、商流、资金流、信息流？  1小时前",
+      "url": "https://www.yicai.com/news/103516104.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  2小时前",
+      "url": "https://www.yicai.com/news/103515790.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "蔚来ES9完成第5万辆新车交付，博世智能驾控中国区销售额首破百亿｜一周车闻自主品牌在50万元级市场酣战持续。  4小时前",
+      "url": "https://www.yicai.com/news/103515919.html",
       "time": ""
     }
   ]
