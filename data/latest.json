@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T16:07:47.653652+08:00",
+    "generatedAt": "2026-12-31T16:37:35.995001+08:00",
     "tradingDate": "2026-12-31",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 21.59
+    "runtimeSeconds": 25.62
   },
   "market": {
     "recommendationCount": 5,
@@ -698,51 +698,21 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "“国家队”最新发声：坚定看好中国资本市场",
-      "url": "https://finance.eastmoney.com/a/202612303968112318.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中国国新：已累计运用股票回购增持专项再贷款及自有资金增持近700亿元",
-      "url": "https://finance.eastmoney.com/a/202612303968101659.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共81只个股涨停 这只网络安全股3连板网络安全概念股中新赛克3连板。一图速览今日连板股&gt;&gt;  51分钟前",
+      "url": "https://www.yicai.com/news/103515452.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单)",
-      "url": "https://finance.eastmoney.com/a/202612313969033674.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "“国家队”发声：坚定看好中国资本市场",
-      "url": "https://topic.eastmoney.com/detail/gjdjdkhzbsc.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "收官！一图回顾A股的2026",
-      "url": "https://finance.eastmoney.com/a/202612313969148473.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红",
-      "url": "https://finance.eastmoney.com/a/202612313969147062.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对",
-      "url": "https://finance.eastmoney.com/a/202612313969149948.html",
+      "source": "Yicai",
+      "title": "收盘｜沪指涨0.76%重回3600点 数据安全概念活跃全市场超4700只个股收涨。  1小时前",
+      "url": "https://www.yicai.com/news/103515504.html",
       "time": ""
     }
   ]
