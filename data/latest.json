@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T17:06:26.722809+08:00",
+    "generatedAt": "2027-01-01T23:53:17.002535+08:00",
     "tradingDate": "2027-01-01",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 33.05
+    "runtimeSeconds": 32.12
   },
   "market": {
     "recommendationCount": 5,
@@ -698,39 +698,51 @@
   ],
   "news": [
     {
-      "source": "Yicai",
-      "title": "一图读懂｜2027全球股市推演一图读懂｜2027全球股市推演  1小时前",
-      "url": "https://www.yicai.com/news/103516437.html",
+      "source": "Eastmoney News",
+      "title": "重磅！2026年A股市场各大榜单出炉",
+      "url": "https://finance.eastmoney.com/a/202701013969722574.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "美铜飙涨近20%！布油重返90美元，特朗普掀超级行情地缘政治和关税再次扰动市场神经。  9小时前",
-      "url": "https://www.yicai.com/news/103516271.html",
+      "source": "Eastmoney News",
+      "title": "全球市场：美股连续第四年上涨 黄金创13年来最大年跌幅 国际油价年涨逾40%",
+      "url": "https://finance.eastmoney.com/a/202701013969613635.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "“几百万资金抢一手”模式退场 北交所打新迈入市值配售新阶段！业内：将引入百亿级增量资金",
+      "url": "https://finance.eastmoney.com/a/202701013969826539.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑”对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。  昨天 22:55",
-      "url": "https://www.yicai.com/news/103516197.html",
+      "source": "Eastmoney News",
+      "title": "新年首日 哪个板块高胜率？1月金股揭晓！",
+      "url": "https://finance.eastmoney.com/a/202701013969786494.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "如何破解供应链金融痛点？国有大行加速AI应用落地如何通过AI打通物流、商流、资金流、信息流？  昨天 21:45",
-      "url": "https://www.yicai.com/news/103516104.html",
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  昨天 20:53",
-      "url": "https://www.yicai.com/news/103515790.html",
+      "source": "Eastmoney News",
+      "title": "“国家队”发声：坚定看好中国资本市场",
+      "url": "https://topic.eastmoney.com/detail/gjdjdkhzbsc.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
+      "url": "https://finance.eastmoney.com/a/202701013969892572.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "新岁启封：一波流畅大行情，照见风幡之辩",
+      "url": "https://finance.eastmoney.com/a/202701013969890822.html",
       "time": ""
     }
   ]
