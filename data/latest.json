@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T16:55:41.472625+08:00",
+    "generatedAt": "2027-01-01T17:06:26.722809+08:00",
     "tradingDate": "2027-01-01",
     "mode": "fast-snapshot",
     "sourceHealth": [
@@ -20,18 +20,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 20.67
+    "runtimeSeconds": 33.05
   },
   "market": {
     "recommendationCount": 5,
@@ -698,51 +698,39 @@
   ],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "重磅！2026年A股市场各大榜单出炉",
-      "url": "https://finance.eastmoney.com/a/202701013969722574.html",
+      "source": "Yicai",
+      "title": "一图读懂｜2027全球股市推演一图读懂｜2027全球股市推演  1小时前",
+      "url": "https://www.yicai.com/news/103516437.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中国证监会发布《证券市场先行赔付指导意见》",
-      "url": "https://finance.eastmoney.com/a/202612313969325318.html",
+      "source": "Yicai",
+      "title": "美铜飙涨近20%！布油重返90美元，特朗普掀超级行情地缘政治和关税再次扰动市场神经。  9小时前",
+      "url": "https://www.yicai.com/news/103516271.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球市场：美股连续第四年上涨 黄金创13年来最大年跌幅 国际油价年涨逾40%",
-      "url": "https://finance.eastmoney.com/a/202701013969613635.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "证监会就金通灵、美尚生态、锦州港证券虚假陈述诉讼案件答记者问",
-      "url": "https://finance.eastmoney.com/a/202612313969409579.html",
+      "source": "Yicai",
+      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑”对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。  昨天 22:55",
+      "url": "https://www.yicai.com/news/103516197.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "Yicai",
+      "title": "如何破解供应链金融痛点？国有大行加速AI应用落地如何通过AI打通物流、商流、资金流、信息流？  昨天 21:45",
+      "url": "https://www.yicai.com/news/103516104.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "“国家队”发声：坚定看好中国资本市场",
-      "url": "https://topic.eastmoney.com/detail/gjdjdkhzbsc.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "2027年资本市场：关注“预期差”",
-      "url": "https://finance.eastmoney.com/a/202701013969842425.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "2027年A股市场展望",
-      "url": "https://finance.eastmoney.com/a/202701013969851597.html",
+      "source": "Yicai",
+      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  昨天 20:53",
+      "url": "https://www.yicai.com/news/103515790.html",
       "time": ""
     }
   ]
